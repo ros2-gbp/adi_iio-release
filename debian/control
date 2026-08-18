@@ -1,0 +1,12 @@
+Source: ros-lyrical-adi-iio
+Section: misc
+Priority: optional
+Maintainer: "Analog Devices" <adrian.suciu@analog.com>
+Build-Depends: debhelper (>= 9.0.0), libiio-dev, python3-scipy <!nocheck>, ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-cppcheck <!nocheck>, ros-lyrical-ament-cmake-cpplint <!nocheck>, ros-lyrical-ament-cmake-lint-cmake <!nocheck>, ros-lyrical-ament-cmake-ros <!nocheck>, ros-lyrical-ament-cmake-xmllint <!nocheck>, ros-lyrical-ament-copyright <!nocheck>, ros-lyrical-ament-lint-auto <!nocheck>, ros-lyrical-ament-lint-common <!nocheck>, ros-lyrical-ament-pep257 <!nocheck>, ros-lyrical-launch <!nocheck>, ros-lyrical-launch-pytest <!nocheck>, ros-lyrical-launch-ros <!nocheck>, ros-lyrical-launch-testing <!nocheck>, ros-lyrical-launch-testing-ament-cmake <!nocheck>, ros-lyrical-rclcpp, ros-lyrical-rclpy <!nocheck>, ros-lyrical-rosidl-default-generators, ros-lyrical-rosidl-typesupport-introspection-cpp, ros-lyrical-std-msgs, ros-lyrical-ros-workspace, ros-lyrical-rosidl-typesupport-fastrtps-c, ros-lyrical-rosidl-typesupport-fastrtps-cpp
+Homepage: https://analogdevicesinc.github.io/iio_ros2/
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-adi-iio
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, libiio-dev, ros-lyrical-rclcpp, ros-lyrical-ros2launch, ros-lyrical-rosidl-default-runtime, ros-lyrical-rosidl-typesupport-introspection-cpp, ros-lyrical-std-msgs, ros-lyrical-ros-workspace
+Description: ROS package to interface with IIO devices
